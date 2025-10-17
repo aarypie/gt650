@@ -1,0 +1,27 @@
+.boxes{
+    width:30px;
+    height:30px;
+    background-color:pink;
+    padding:20px;
+    margin:20px;
+    border:2px solid rgb(132, 9, 132);
+}
+*{
+    padding:0;
+    margin:0;
+}
+.box{
+    background-color:beige;
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 70px;
+}
+.image{
+    background-color: rgb(197, 104, 137);
+    width:100vw;
+    height:100vh;
+    background-image: url("https://ssmotocorp.com/cdn/shop/files/rn-image_picker_lib_temp_35006bd7-d007-46b7-aba1-2e2097a39ffd.jpg?v=1758358550&width=1946");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
